@@ -5,7 +5,7 @@ from pathlib import Path
 
 LINE = (
     "I'm late because a man asked me to watch his dog for a minute, "
-    "that was forty minutes ago, and I'm still standing there."
+    "that was forty minutes ago, and I'm still there, being trusted."
 )
 LIMIT = 140
 OUTPUT_DIRS = (Path("/output"), Path("output"))
